@@ -8,7 +8,7 @@ Most of my time goes into JavaScript end to end: React and Next.js on the fronte
 
 - **PropertyBulbul**: a hyperlocal real estate platform for Chandigarh Tricity, with 100+ active listings and programmatic local SEO pages
 - **Creator SaaS** *(in progress)*: a fan subscription platform for Indian creators, designed around Razorpay UPI AutoPay
-- **Ink of Memories**: the online storefront for my printing business
+- **Ink of Memories**: the online storefront for printing business
 
 ## 🛠️ What I work with
 
