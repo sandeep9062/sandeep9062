@@ -6,7 +6,8 @@ Most of my time goes into JavaScript end to end: React and Next.js on the fronte
 
 ## 🚀 What I'm building
 
-- **PropertyBulbul**: a hyperlocal real estate platform for Chandigarh Tricity, with 100+ active listings and programmatic local SEO pages
+- **PropertyBulbul**: a hyperlocal real estate platform for Chandigarh Tricity, with 100+ active listings and programmatic local SEO pages.
+-  website :[propertybulbul.com](https://propertybulbul.com/)
 - **Creator SaaS** *(in progress)*: a fan subscription platform for Indian creators, designed around Razorpay UPI AutoPay
 - **Ink of Memories**: the online storefront for printing business
 
@@ -39,7 +40,7 @@ I'm open to new opportunities, especially:
 ## 🎓 Background
 
 - MCA (Computer Science), Panjab University, Chandigarh
-- MERN Stack Developer at Space Window (Jan 2025 to Jul 2026)
+- MERN Stack Developer at Space Window (Jan 2025 to Sep 2026)
 - Full Stack Developer at Jasmine Enterprises (Jun 2022 to Jul 2023)
 
 ## 📫 Get in touch
